@@ -10,7 +10,7 @@
       "languageColor": "#dea584",
       "stars": 0,
       "forks": 0,
-      "details": "A tauri app that lets the user control the upload/download rate for apps and for the machine.",
+      "details": "A tauri app that lets the user control the upload/download rate for apps and for the machine."
     },
     {
       "name": "discord-rust",
