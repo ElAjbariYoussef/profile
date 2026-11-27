@@ -2,6 +2,16 @@
   "profileAvatar": "https://avatars.githubusercontent.com/u/181563201?v=4",
   "projects": [
     {
+      "name": "NetworkControlCenter",
+      "description": "A tauri app that lets the user control the upload/download rate for apps and for the machine.",
+      "url": "https://github.com/notwinterdust/NetworkControlCenter",
+      "visibility": "public",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 0,
+      "forks": 0,
+      },
+    {
       "name": "discord-rust",
       "description": "A rust library that wraps Discord bot API.",
       "url": "https://github.com/notwinterdust/discord-rust",
